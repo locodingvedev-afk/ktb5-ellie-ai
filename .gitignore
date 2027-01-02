@@ -1,0 +1,10 @@
+# 주차별 가상 환경 제외
+**/.venv/
+
+
+# 파이썬 캐시
+__pycache__/
+*.py[cod]
+
+.DS_Store
+**/.DS_Store
