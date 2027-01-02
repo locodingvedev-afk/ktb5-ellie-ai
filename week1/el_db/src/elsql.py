@@ -1,5 +1,5 @@
 import click
-from commands.el_cli import start_cli
+from week1.el_db.src.commands.el_cli import start_cli
 
 @click.command()
 @click.option('--host', default='127.0.0.1', show_default=True, help='el_db bind host')
